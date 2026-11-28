@@ -1,21 +1,22 @@
 # 🏥 Emergency Patient Management System
 
-A menu-driven **Emergency Patient Management System developed using C** that manages patient registration, priority-based processing and treatment records using a dynamically allocated Singly Linked List.
+A menu-driven **Emergency Patient Management System developed using C** that manages patient registration, priority-based processing, and treatment records using a dynamically allocated Singly Linked List.
 
 The project demonstrates practical applications of **Data Structures, Pointers, Dynamic Memory Allocation, File Handling, and Modular Programming**.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
 ## 📌 Overview
 
 In a hospital environment, patients may require different levels of attention. A simple first-come, first-served approach may not always be suitable.
+
 This project implements a priority-based patient management system where patients are organized according to their criticality score and age.
 
 The system maintains patient records dynamically and preserves important information using file handling.
 
-**Note:** This is an educational software simulation. Priority scores are entered by the user; the application does not perform medical diagnosis or automated clinical triage.
+> **Note:** This is an educational software simulation. Priority scores are entered by the user; the application does not perform medical diagnosis or automated clinical triage.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
 ## ✨ Key Features
 
@@ -32,7 +33,21 @@ The system maintains patient records dynamically and preserves important informa
 - **Persistent Storage:** Automatically saves and loads patient records using files.
 - **Memory Management:** Dynamically allocates and releases memory.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
+
+## 📋 Available Operations
+
+| Option | Operation |
+|---|---|
+| 1 | Admit Patient |
+| 2 | Display All Patient Details |
+| 3 | Treat the Patient |
+| 4 | Display Records in Reverse |
+| 5 | Find Middle Patient |
+| 6 | Search Patient by ID |
+| 7 | Exit |
+
+---
 
 ## ⚙️ Priority Management Logic
 
@@ -49,7 +64,7 @@ Patients are arranged using the following priority rules:
 Suppose the following patients are registered:
 
 | Patient | Score | Age |
-|------|---:|---:|
+|---|---:|---:|
 | Ravi | 5 | 25 |
 | Kumar | 8 | 30 |
 | Kiran | 5 | 25 |
@@ -64,7 +79,7 @@ The resulting priority order will be:
 
 This ensures stable priority-based insertion.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
 ## 🧠 Data Structure Used
 
@@ -93,16 +108,17 @@ typedef struct Patient
 | ID   | Name   | Age | Score | Next |
 +------+--------+-----+-------+------+
 | 101  | Ravi   | 25  |   5   |  o---|---->
-+------+--------+-----+-------+------+     |
-                                           |
-                                           v
-                                   +---------------+
-                                   | Next Patient  |
-                                   +---------------+
++------+--------+-----+-------+------+    |
+                                          |
+                                          v
+                                  +---------------+
+                                  | Next Patient  |
+                                  +---------------+
+```
 
 The `next` pointer connects each patient node to the following node. The last node points to `NULL`.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
 ## 📂 Project Structure
 
@@ -119,7 +135,7 @@ Emergency-Patient-Management-System/
 ├── treatment_history.txt
 │
 └── README.md
-
+```
 
 | File | Responsibility |
 |---|---|
@@ -131,6 +147,7 @@ Emergency-Patient-Management-System/
 | `patient_records.txt` | Stores active patient records |
 | `treatment_history.txt` | Stores completed treatment records |
 
+---
 
 ## 💾 File Handling and Data Persistence
 
@@ -153,7 +170,7 @@ The project uses two separate files to maintain patient information.
 - Uses append mode to preserve previous treatment records.
 - Prevents previously used patient IDs from being registered again.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
 ## 🛠️ Technologies and Concepts
 
@@ -179,21 +196,9 @@ The project uses two separate files to maintain patient information.
 - Visual Studio Code / Terminal
 - Valgrind for memory debugging
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
-## 📋 Available Operations
 
-| Option | Operation |
-|---|---|
-| 1 | Admit Patient |
-| 2 | Display All Patient Details |
-| 3 | Treat the Patient |
-| 4 | Display Records in Reverse |
-| 5 | Find Middle Patient |
-| 6 | Search Patient by ID |
-| 7 | Exit |
-
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 🔍 Memory Management
 
@@ -205,7 +210,7 @@ Dynamic memory allocation is used because the number of patient records can chan
 
 Valgrind can be used to inspect memory-related issues and verify memory handling.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
 
 ## 🎯 Learning Outcomes
 
@@ -218,11 +223,14 @@ Through this project, I gained practical experience in:
 - Organizing a C application into multiple source files.
 - Handling memory ownership and resource cleanup.
 
--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+---
+
 ## 👩‍💻 Author
 
 **Chandrakala Peddakotla**
 
 Developed as a C programming project to strengthen practical knowledge of Data Structures, Memory Management, and System-Level Programming.
+
+---
 
 ⭐ If you find this project useful, feel free to explore the source code!
